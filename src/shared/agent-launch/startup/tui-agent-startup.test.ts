@@ -50,6 +50,12 @@ describe('argv prompt separator (#48072)', () => {
     )
   })
 
+  it('keeps a prefill operand separate from the startup prompt', () => {
+    expect(promptLaunch('--prefill -- --disallowedTools Agent', 'posix')).toBe(
+      "claude '--prefill' '--' '--disallowedTools' 'Agent' '--' 'Reply OK'"
+    )
+  })
+
   it('ignores a `--` inside a wrapper command override', () => {
     expect(promptLaunch('', 'posix', 'grok', 'mise exec -- grok')).toBe(
       "mise exec -- grok '--' 'Reply OK'"

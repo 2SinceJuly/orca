@@ -32,6 +32,7 @@ const AGENT_REQUIRED_VALUE_OPTIONS: Partial<Record<AgentType, readonly string[]>
     '--permission-mode',
     '--permission-prompts',
     '--permission-prompt-tool',
+    '--prefill',
     '--plugin-dir',
     '--plugin-url',
     '--remote-control-session-name-prefix',
